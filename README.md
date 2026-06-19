@@ -77,14 +77,6 @@ Abra os notebooks na interface do Jupyter na seguinte ordem:
 
 ---
 
-## Ambiente de Desenvolvimento
-
-- Python 3.11
-- Pop!_OS (Linux)
-- Hardware: Lenovo LOQ 15IRX9 (i5-13450HX, 16GB DDR5)
-
----
-
 ## Referências
 
 - SNAP Datasets: https://snap.stanford.edu/data/email-EuAll.html  
